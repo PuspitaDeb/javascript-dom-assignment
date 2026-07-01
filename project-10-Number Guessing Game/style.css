@@ -1,0 +1,24 @@
+body { display:flex; 
+    justify-content:center; 
+    align-items:center; 
+    height:100vh; 
+    font-family:Arial; 
+    background:#fafafa; }
+
+
+.card { text-align:center; 
+    background:white; 
+    padding:30px; 
+    border-radius:10px; 
+    box-shadow:0 0 10px rgba(0,0,0,0.1); }
+
+
+input, button { padding:8px; 
+    margin-top:10px; }
+
+
+button { background:#e91e63; 
+    color:white; 
+    border:none;
+     border-radius:5px; 
+     cursor:pointer; }

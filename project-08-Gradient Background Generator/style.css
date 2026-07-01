@@ -1,0 +1,21 @@
+body { margin:0; 
+       height:100vh; 
+       display:flex; 
+       justify-content:center; 
+       align-items:center; 
+       font-family:Arial; 
+       transition: background 0.3s ease; }
+
+button { padding:10px 20px;
+     border:none; 
+     border-radius:5px; 
+     background:#333; 
+     color:white; 
+     cursor:pointer; }
+
+
+#cssCode { margin-top:15px; 
+    font-family:monospace;
+     background:#eee;
+      padding:8px;
+       border-radius:5px; }

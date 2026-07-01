@@ -1,0 +1,2 @@
+body { display:flex; justify-content:center; align-items:center; height:100vh; margin:0; background:aquamarine; }
+h2 { color:black; font-family:'Courier New', monospace; font-size:60px; }
